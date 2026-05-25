@@ -1,0 +1,129 @@
+<?php
+
+$name = "Ashutosh Jagdale";
+$roll = 4068;
+$branch = "CSE(IOT)";
+
+$marks = array(78, 85, 90, 88, 76);
+
+$student = array(
+"Name" => $name,
+"Roll No" => $roll,
+"Branch" => $branch
+);
+
+$total = array_sum($marks);
+$average = $total / count($marks);
+
+if($average >= 90) {
+$grade = "A+";
+}
+elseif($average >= 75) {
+$grade = "A";
+}
+elseif($average >= 60) {
+$grade = "B";
+}
+else {
+$grade = "C";
+}
+
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Student Information System</title>
+
+<style>
+
+body {
+font-family: Arial, sans-serif;
+background-color: #eef2f7;
+text-align: center;
+}
+
+.container {
+width: 60%;
+margin: auto;
+background: white;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0px 0px 10px gray;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+}
+
+th, td {
+border: 1px solid #333;
+padding: 10px;
+}
+
+th {
+background-color: #4CAF50;
+color: white;
+}
+
+.result {
+margin-top: 15px;
+font-weight: bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Report Card</h1>
+
+<h2>Student Details</h2>
+
+<table>
+
+<?php
+foreach($student as $key => $value) {
+echo "<tr><td><b>$key</b></td><td>$value</td></tr>";
+}
+?>
+
+</table>
+
+<h2>Subject Marks</h2>
+
+<table>
+
+<tr>
+<th>Subject</th>
+<th>Marks</th>
+</tr>
+
+<?php
+for($i = 0; $i < count($marks); $i++) {
+echo "<tr><td>Subject ".($i+1)."</td><td>$marks[$i]</td></tr>";
+}
+?>
+
+</table>
+
+<div class="result">
+
+<?php
+echo "Total Marks: $total <br>";
+echo "Average: ".round($average,2)."<br>";
+echo "Grade: $grade";
+?>
+
+</div>
+
+</div>
+
+</body>
+</html>

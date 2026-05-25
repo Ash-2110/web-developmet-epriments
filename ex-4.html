@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>jQuery Selectors and Events Example</title>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+
+body{
+font-family: Arial;
+padding:20px;
+}
+
+.box{
+width:200px;
+height:100px;
+background-color:lightblue;
+text-align:center;
+line-height:100px;
+margin-top:10px;
+}
+
+.highlight{
+background-color:yellow;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>jQuery Selectors and Events Demo</h2>
+
+<p id="para">Click the button to change my color.</p>
+
+<input type="text" id="textbox" placeholder="Type something...">
+
+<p class="output"></p>
+
+<button id="btn">Click Me</button>
+
+<div class="box">Hover on Me</div>
+
+<script>
+
+$(document).ready(function(){
+
+$("#btn").click(function(){
+$("#para").css("color","red");
+});
+
+$(".box").hover(function(){
+$(this).toggleClass("highlight");
+});
+
+$("#textbox").keyup(function(){
+$(".output").text("You typed: " + $(this).val());
+});
+
+});
+
+</script>
+
+</body>
+</html>

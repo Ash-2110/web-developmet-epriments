@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML5 Experiment</title>
+
+<style>
+body{
+font-family: Arial;
+background-color:#f2f2f2;
+text-align:center;
+}
+
+header{
+background-color:#333;
+color:white;
+padding:15px;
+}
+
+section{
+background:white;
+margin:20px;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 0px 5px gray;
+}
+
+footer{
+background:#333;
+color:white;
+padding:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>HTML5 Experiment Demo</h1>
+</header>
+
+<section>
+<h2>1. Audio Example</h2>
+<audio controls>
+<source src="sample.mp3" type="audio/mpeg">
+</audio>
+</section>
+
+<section>
+<h2>2. Video Example</h2>
+<video width="320" height="200" controls>
+<source src="sample.mp4" type="video/mp4">
+</video>
+</section>
+
+<section>
+<h2>3. Canvas Drawing</h2>
+
+<canvas id="myCanvas" width="200" height="100" style="border:1px solid black;"></canvas>
+
+<script>
+var c = document.getElementById("myCanvas");
+var ctx = c.getContext("2d");
+
+ctx.fillStyle = "orange";
+ctx.fillRect(20,20,150,50);
+</script>
+
+</section>
+
+<section>
+
+<h2>4. HTML5 Form Controls</h2>
+
+<form>
+
+Name:
+<input type="text"><br><br>
+
+Email:
+<input type="email"><br><br>
+
+Date of Birth:
+<input type="date"><br><br>
+
+Age:
+<input type="number" min="1" max="100"><br><br>
+
+Satisfaction:
+<input type="range" min="1" max="10"><br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+</section>
+
+<footer>
+<p>HTML5 Experiment Demo</p>
+</footer>
+
+</body>
+</html>

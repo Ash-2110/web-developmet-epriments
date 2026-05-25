@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Student Registration Form</title>
+
+<style>
+
+body {
+font-family: Arial;
+background-color: #f2f2f2;
+}
+
+.form-box {
+width: 400px;
+margin: auto;
+padding: 20px;
+background: white;
+border-radius: 10px;
+box-shadow: 0px 0px 10px gray;
+}
+
+h2 {
+text-align: center;
+}
+
+input, textarea {
+width: 100%;
+padding: 8px;
+margin: 5px 0 15px;
+}
+
+input[type="submit"] {
+background-color: green;
+color: white;
+border: none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h2>Student Registration Form</h2>
+
+<form>
+
+Name:
+<input type="text" name="name"
+pattern="[A-Za-z]{3,}"
+title="Only letters, minimum 3 characters"
+required>
+
+Email:
+<input type="email" name="email"
+pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}"
+required>
+
+Phone Number:
+<input type="text" name="phone"
+pattern="[0-9]{10}"
+required>
+
+Password:
+<input type="password" name="password"
+pattern="(?=.*[A-Z])(?=.*[0-9]).{6,}"
+required>
+
+Address:
+<textarea name="address" required></textarea>
+
+<input type="submit" value="Register">
+
+</form>
+
+</div>
+
+</body>
+</html>

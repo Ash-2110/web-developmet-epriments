@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+
+<?xml-stylesheet type="text/xsl" href="student.xsl"?>
+
+<student>
+
+<name>Ashutosh jagdale</name>
+
+<rollno>406</rollno>
+
+<branch>CSE(IOT)</branch>
+
+<email>ashuh@gmail.com</email>
+
+</student>
